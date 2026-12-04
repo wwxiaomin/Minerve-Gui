@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b090c">
+    <meta name="description" content="Minerve Gui 的个人作品集与个人介绍。">
+    <title>Minerve Gui · 个人主页</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__glow backdrop__glow--one"></div>
+      <div class="backdrop__glow backdrop__glow--two"></div>
+      <div class="backdrop__grid"></div>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Minerve Gui 主页">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">Minerve Gui</span>
+      </a>
+      <div class="topbar__right">
+        <span class="topbar__section">PERSONAL ARCHIVE</span>
+        <span class="topbar__divider" aria-hidden="true"></span>
+        <button class="topbar__contact" type="button" data-open-tab="about">联系</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <nav class="icon-rail" aria-label="主页栏目">
+        <button class="rail-button is-active" type="button" data-tab="overview" aria-label="概览" title="概览">
+          <span class="symbol symbol--overview" aria-hidden="true"></span>
+        </button>
+        <button class="rail-button" type="button" data-tab="projects" aria-label="项目" title="项目">
+          <span class="symbol symbol--projects" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <button class="rail-button" type="button" data-tab="writing" aria-label="表达" title="表达">
+          <span class="symbol symbol--writing" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+        <button class="rail-button" type="button" data-tab="selected" aria-label="精选" title="精选">
+          <span class="symbol symbol--selected" aria-hidden="true"><i></i></span>
+        </button>
+        <button class="rail-button" type="button" data-tab="about" aria-label="关于" title="关于">
+          <span class="symbol symbol--about" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+      </nav>
+
+      <section class="profile-window" aria-labelledby="profile-name">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--tr" aria-hidden="true"></span>
+        <span class="corner corner--bl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+
+        <header class="profile-header">
+          <p class="eyebrow">PERSONAL FILE <span>·</span> 个人档案</p>
+          <div class="profile-header__main">
+            <div class="avatar-wrap" aria-label="头像待替换">
+              <div class="avatar" aria-hidden="true"><span>MG</span></div>
+              <span class="avatar-caption">待替换头像</span>
+            </div>
+            <div class="profile-copy">
+              <h1 id="profile-name">Minerve Gui</h1>
+              <p class="profile-intro">一句话介绍 · 待填写（例如：正在做的事，以及你长期关注的方向）</p>
+            </div>
+            <span class="profile-status"><i aria-hidden="true"></i>档案持续完善中</span>
+          </div>
+        </header>
+
+        <nav class="tab-bar" role="tablist" aria-label="个人主页内容">
+          <button class="tab-button is-active" id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview" tabindex="0" data-tab="overview">概览</button>
+          <button class="tab-button" id="tab-projects" type="button" role="tab" aria-selected="false" aria-controls="panel-projects" tabindex="-1" data-tab="projects">项目</button>
+          <button class="tab-button" id="tab-writing" type="button" role="tab" aria-selected="false" aria-controls="panel-writing" tabindex="-1" data-tab="writing">表达</button>
+          <button class="tab-button" id="tab-selected" type="button" role="tab" aria-selected="false" aria-controls="panel-selected" tabindex="-1" data-tab="selected">精选</button>
+          <button class="tab-button" id="tab-about" type="button" role="tab" aria-selected="false" aria-controls="panel-about" tabindex="-1" data-tab="about">关于</button>
+        </nav>
+
+        <div class="panels">
+          <section class="panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0" data-panel="overview">
+            <div class="overview-grid">
+              <div class="overview-bio">
+                <div class="section-heading"><span class="section-heading__mark" aria-hidden="true"></span><h2>简介</h2><span class="section-heading__line"></span></div>
+                <div class="prose">
+                  <p class="placeholder">个人简介第一段 · 待补充。建议用两三句话说明你的专业方向、关注的问题，以及你习惯的工作方式。</p>
+                  <p class="placeholder">个人简介第二段 · 待补充。可以补充教育背景、服务过的领域，或你希望访客先了解的一件事。</p>
+                  <p class="placeholder">个人简介第三段 · 待补充。也可以留空，或替换成一句你愿意被记住的话。</p>
+                </div>
+                <div class="identity-chip placeholder">职业 / 身份 · 待填写</div>
+              </div>
+
+              <aside class="recent-card">
+                <div class="section-heading"><span class="section-heading__mark" aria-hidden="true"></span><h2>最近动态</h2><span class="section-heading__note">RECENT</span></div>
+                <ol class="activity-list">
+                  <li><time class="placeholder">时间 · 待填写</time><p class="placeholder">最近动态 · 待补充。用一句话说明你此刻正在推进的事。</p></li>
+                  <li><time class="placeholder">时间 · 待填写</time><p class="placeholder">最近动态 · 待补充。可以是完成的一个阶段，或刚开始的一次尝试。</p></li>
+                  <li><time class="placeholder">时间 · 待填写</time><p class="placeholder">最近动态 · 待补充。也可以替换成阅读、写作或学习的记录。</p></li>
+                </ol>
+              </aside>
+            </div>
+          </section>
+
+          <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" data-panel="projects" hidden>
+            <div class="panel-title-row"><div><p class="panel-kicker">IN PROGRESS</p><h2 class="panel-title">项目</h2></div><span class="panel-aside">正在进行 · 待补充</span></div>
+            <ol class="project-list">
+              <li><span class="project-stage placeholder">阶段 · 待填写</span><div class="project-list__copy"><h3 class="placeholder">进行中项目 · 待填写</h3><p class="placeholder">一句话说明项目目标与当前进度 · 待补充</p></div><time class="placeholder">时间 · 待填写</time></li>
+              <li><span class="project-stage placeholder">阶段 · 待填写</span><div class="project-list__copy"><h3 class="placeholder">进行中项目 · 待填写</h3><p class="placeholder">一句话说明项目目标与当前进度 · 待补充</p></div><time class="placeholder">时间 · 待填写</time></li>
+              <li><span class="project-stage placeholder">阶段 · 待填写</span><div class="project-list__copy"><h3 class="placeholder">进行中项目 · 待填写</h3><p class="placeholder">一句话说明项目目标与当前进度 · 待补充</p></div><time class="placeholder">时间 · 待填写</time></li>
+            </ol>
+            <p class="panel-footnote">当前展示为占位结构，替换为真实项目后版式不变。</p>
+          </section>
+
+          <section class="panel" id="panel-writing" role="tabpanel" aria-labelledby="tab-writing" tabindex="0" data-panel="writing" hidden>
+            <div class="panel-title-row"><div><p class="panel-kicker">NOTES</p><h2 class="panel-title">表达</h2></div><span class="panel-aside">文章与随笔</span></div>
+            <ol class="writing-list">
+              <li><div class="writing-meta"><time class="placeholder">日期 · 待填写</time><span class="placeholder">类别 · 待填写</span></div><div><h3 class="placeholder">文章标题 · 待填写</h3><p class="placeholder">摘要 · 待补充。用一两句话说明这篇文章在讨论什么。</p></div><span class="writing-arrow" aria-hidden="true">↗</span></li>
+              <li><div class="writing-meta"><time class="placeholder">日期 · 待填写</time><span class="placeholder">类别 · 待填写</span></div><div><h3 class="placeholder">随笔标题 · 待填写</h3><p class="placeholder">摘要 · 待补充。可以是一段观察、一次复盘或一个未完成的念头。</p></div><span class="writing-arrow" aria-hidden="true">↗</span></li>
+              <li><div class="writing-meta"><time class="placeholder">日期 · 待填写</time><span class="placeholder">类别 · 待填写</span></div><div><h3 class="placeholder">文章标题 · 待填写</h3><p class="placeholder">摘要 · 待补充。用一两句话说明这篇文章在讨论什么。</p></div><span class="writing-arrow" aria-hidden="true">↗</span></li>
+              <li><div class="writing-meta"><time class="placeholder">日期 · 待填写</time><span class="placeholder">类别 · 待填写</span></div><div><h3 class="placeholder">随笔标题 · 待填写</h3><p class="placeholder">摘要 · 待补充。用一两句话说明这篇文章在讨论什么。</p></div><span class="writing-arrow" aria-hidden="true">↗</span></li>
+            </ol>
+            <p class="panel-footnote">文章链接待本人补充后开放，当前不跳转。</p>
+          </section>
+
+          <section class="panel" id="panel-selected" role="tabpanel" aria-labelledby="tab-selected" tabindex="0" data-panel="selected" hidden>
+            <div class="panel-title-row"><div><p class="panel-kicker">SELECTED WORK</p><h2 class="panel-title">精选作品</h2></div><span class="panel-aside">三个可编辑项目位</span></div>
+            <p class="panel-intro">展开卡片可查看项目背景、职责、过程与成果。没有填写的内容会继续显示为占位。</p>
+            <div class="work-grid">
+              <article class="work-card"><div class="work-art"><span class="work-number">01</span><span class="work-art__placeholder">待替换图片</span><span class="work-art__glyph" aria-hidden="true">◇</span></div><div class="work-card__body"><h3 class="placeholder">项目名称 · 待填写</h3><p class="placeholder">一句话概述 · 待补充（这个项目解决了什么问题）</p><details><summary>展开项目详情<span aria-hidden="true">＋</span></summary><dl><div><dt>项目背景</dt><dd class="placeholder">待补充：项目缘起、面向用户与限制条件。</dd></div><div><dt>我的职责</dt><dd class="placeholder">待填写：你负责的部分与协作角色。</dd></div><div><dt>制作过程</dt><dd class="placeholder">待补充：关键阶段、方法与取舍。</dd></div><div><dt>成果</dt><dd class="placeholder">待填写：可核实的结果，或你的收获。</dd></div><div><dt>图片说明</dt><dd class="placeholder">图片说明 · 待补充</dd></div></dl></details></div></article>
+              <article class="work-card"><div class="work-art"><span class="work-number">02</span><span class="work-art__placeholder">待替换图片</span><span class="work-art__glyph" aria-hidden="true">◇</span></div><div class="work-card__body"><h3 class="placeholder">项目名称 · 待填写</h3><p class="placeholder">一句话概述 · 待补充（这个项目解决了什么问题）</p><details><summary>展开项目详情<span aria-hidden="true">＋</span></summary><dl><div><dt>项目背景</dt><dd class="placeholder">待补充：项目缘起、面向用户与限制条件。</dd></div><div><dt>我的职责</dt><dd class="placeholder">待填写：你负责的部分与协作角色。</dd></div><div><dt>制作过程</dt><dd class="placeholder">待补充：关键阶段、方法与取舍。</dd></div><div><dt>成果</dt><dd class="placeholder">待填写：可核实的结果，或你的收获。</dd></div><div><dt>图片说明</dt><dd class="placeholder">图片说明 · 待补充</dd></div></dl></details></div></article>
+              <article class="work-card"><div class="work-art"><span class="work-number">03</span><span class="work-art__placeholder">待替换图片</span><span class="work-art__glyph" aria-hidden="true">◇</span></div><div class="work-card__body"><h3 class="placeholder">项目名称 · 待填写</h3><p class="placeholder">一句话概述 · 待补充（这个项目解决了什么问题）</p><details><summary>展开项目详情<span aria-hidden="true">＋</span></summary><dl><div><dt>项目背景</dt><dd class="placeholder">待补充：项目缘起、面向用户与限制条件。</dd></div><div><dt>我的职责</dt><dd class="placeholder">待填写：你负责的部分与协作角色。</dd></div><div><dt>制作过程</dt><dd class="placeholder">待补充：关键阶段、方法与取舍。</dd></div><div><dt>成果</dt><dd class="placeholder">待填写：可核实的结果，或你的收获。</dd></div><div><dt>图片说明</dt><dd class="placeholder">图片说明 · 待补充</dd></div></dl></details></div></article>
+            </div>
+          </section>
+
+          <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" data-panel="about" hidden>
+            <div class="panel-title-row"><div><p class="panel-kicker">PROFILE</p><h2 class="panel-title">关于</h2></div><span class="panel-aside">个人资料 · 待补充</span></div>
+            <div class="about-sections">
+              <section class="about-block"><h3>个人简介</h3><div class="about-block__content"><p class="placeholder">职业 / 身份 · 待填写</p><p class="placeholder">个人简介第一段 · 待补充。建议用两三句话说明你的专业方向、关注的问题，以及你习惯的工作方式。</p><p class="placeholder">个人简介第二段 · 待补充。可以补充教育背景、服务过的领域，或你希望访客先了解的一件事。</p><p class="placeholder">个人简介第三段 · 待补充。也可以留空，或替换成一句你愿意被记住的话。</p></div></section>
+              <section class="about-block"><h3>工作经历 <span>EXPERIENCE</span></h3><ol class="timeline"><li><time class="placeholder">时间 · 待填写</time><div><p class="placeholder">职位 / 角色 · 待填写 <span class="muted">/ 机构 · 待填写</span></p><p class="placeholder">经历描述 · 待补充。用一两句话说明你在这里负责什么、参与了哪些环节。</p></div></li><li><time class="placeholder">时间 · 待填写</time><div><p class="placeholder">职位 / 角色 · 待填写 <span class="muted">/ 机构 · 待填写</span></p><p class="placeholder">经历描述 · 待补充。用一两句话说明你在这里负责什么、参与了哪些环节。</p></div></li><li><time class="placeholder">时间 · 待填写</time><div><p class="placeholder">职位 / 角色 · 待填写 <span class="muted">/ 机构 · 待填写</span></p><p class="placeholder">经历描述 · 待补充。用一两句话说明你在这里负责什么、参与了哪些环节。</p></div></li></ol></section>
+              <section class="about-block"><h3>教育背景 <span>EDUCATION</span></h3><ol class="timeline"><li><time class="placeholder">时间 · 待填写</time><div><p class="placeholder">学校 · 待填写 <span class="muted">/ 专业或方向 · 待填写</span></p><p class="placeholder">补充说明 · 待填写</p></div></li><li><time class="placeholder">时间 · 待填写</time><div><p class="placeholder">学校 · 待填写 <span class="muted">/ 专业或方向 · 待填写</span></p><p class="placeholder">补充说明 · 待填写</p></div></li></ol></section>
+              <section class="about-block"><h3>技能 <span>SKILLS</span></h3><div class="skill-groups"><div><h4 class="placeholder">技能方向 01 · 待填写</h4><ul><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li></ul></div><div><h4 class="placeholder">技能方向 02 · 待填写</h4><ul><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li></ul></div><div><h4 class="placeholder">技能方向 03 · 待填写</h4><ul><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li><li class="placeholder">技能项 · 待填写</li></ul></div></div></section>
+              <section class="about-block" id="contact"><h3>网站与联系方式 <span>CONTACT</span></h3><p class="contact-intro">如果你想聊聊合作、项目，或只是打个招呼，欢迎通过下面的方式联系我。</p><dl class="contact-list"><div><dt>邮箱</dt><dd class="placeholder">邮箱 · 待填写</dd></div><div><dt>网站</dt><dd class="placeholder">网站 · 待填写</dd></div><div><dt>平台 01</dt><dd class="placeholder">社交平台 01 · 待填写 · 账号 · 待填写</dd></div><div><dt>平台 02</dt><dd class="placeholder">社交平台 02 · 待填写 · 账号 · 待填写</dd></div><div><dt>平台 03</dt><dd class="placeholder">社交平台 03 · 待填写 · 账号 · 待填写</dd></div></dl><p class="panel-footnote">以上联系方式与链接待本人补充后启用，当前不跳转。</p></section>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>Minerve Gui <span class="footer__separator">|</span> © <span id="year">2026</span> Minerve Gui</span><div><button type="button" data-open-tab="about">联系方式</button><button type="button" id="back-to-top">回到顶部 <span aria-hidden="true">›</span></button></div></footer>
+    <p class="template-note">带虚线的字段为待填写占位，可按本人资料逐项替换。</p>
+  </body>
+</html>
